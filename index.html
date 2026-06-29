@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ZZZ Survey</title>
+</head>
+
+<body style="
+background-color:#121212;
+color:white;
+font-family:Arial;
+">
+
+<div style="
+width:800px;
+margin:auto;
+background:#1e1e1e;
+padding:25px;
+border-radius:15px;
+margin-top:50px;
+">
+
+    <h1 style="text-align:center;">
+        ZZZ SURVEY
+    </h1>
+    
+
+    <hr>
+
+    <form id="Sheet1"
+action="https://script.google.com/macros/s/AKfycbyCI5qh4-TX4J8qnBgUQcxFVQJSsYotQeqGXJ8T7FmITGW8r6mGt_ZRu-DmgDKZ626d/exec"
+method="POST"target="hiddenFrame"onsubmit="alert('Survey submitted successfully'">
+
+    <h3>Name</h3>
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+        style="width:300px; padding:8px;">
+
+    <h3>Email</h3>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        style="width:300px; padding:8px;">
+
+    <h3>Age</h3>
+    <input
+        type="number"
+        id="age"
+        name="age"
+        min="1"
+        max="100"
+        placeholder="Enter your age"
+        style="width:300px; padding:8px;">
+
+    <h3>Do you play ZZZ?</h3>
+
+    <input
+        type="radio"
+        id="playsYes"
+        name="playsZZZ"
+        value="Yes">
+    <label for="playsYes">Yes</label>
+
+    <br>
+
+    <input
+        type="radio"
+        id="playsNo"
+        name="playsZZZ"
+        value="No">
+    <label for="playsNo">No</label>
+
+    <h3>At your current investment, how many S-Rank Agents do you have?</h3>
+
+    <input
+        type="radio"
+        id="agents1"
+        name="sRankAgents"
+        value="0-5">
+    <label for="agents1">0-5</label>
+
+    <br>
+
+    <input
+        type="radio"
+        id="agents2"
+        name="sRankAgents"
+        value="5-10">
+    <label for="agents2">5-10</label>
+
+    <br>
+
+    <input
+        type="radio"
+        id="agents3"
+        name="sRankAgents"
+        value="10-20">
+    <label for="agents3">10-20</label>
+
+    <br>
+
+    <input
+        type="radio"
+        id="agents4"
+        name="sRankAgents"
+        value="20-25">
+    <label for="agents4">20-25</label>
+    
+    <br>
+
+    <input
+        type="radio"
+        id="agents5"
+        name="sRankAgents"
+        value="I have them all lol">
+    <label for="agents5">I have them all lol</label>
+
+    <h3>Favorite Faction</h3>
+
+    <select
+        id="faction"
+        name="faction"
+        style="padding:8px;">
+
+        <option value="Cunning Hares">Cunning Hares</option>
+        <option value="Victoria Housekeeping">Victoria Housekeeping</option>
+        <option value="SOC">Sons of Calydon</option>
+        <option value="Mockingbird">Mockingbird</option>
+        <option value="Spookshack">Spookshack</option>
+        <option value="AOD">Angels of Delusion</option>
+        <option value="Phaethon">Phaethon</option>
+        <option value="OBOL">Obol Squad</option>
+        <option value="CISRT">Criminal Investigation Special Response Team</option>
+        <option value="HSO6">Hollow Special Operations Section 6</option>
+        <option value="Stars of Lyra">Stars of Lyra</option>
+        <option value="Yunkui Summit">Yunkui Summit</option>
+        <option value="Krampus">Krampus Compliance Authority</option>
+        <option value="ESD">External Strategy Division</option>
+       
+
+        
+
+
+    </select>
+
+    <h3>What content do you enjoy?</h3>
+
+    <input
+        type="checkbox"
+        id="story"
+        name="content"
+        value="Story">
+    <label for="story">Story</label>
+
+    <br>
+
+    <input
+        type="checkbox"
+        id="combat"
+        name="content"
+        value="Combat">
+    <label for="combat">Combat</label>
+
+    <br>
+
+    <input
+        type="checkbox"
+        id="characters"
+        name="content"
+        value="Characters">
+    <label for="characters">Characters</label>
+
+    <br>
+
+    <input
+        type="checkbox"
+        id="gacha"
+        name="content"
+        value="Gacha">
+    <label for="gacha">Gacha</label>
+
+    <h3>Additional Comments</h3>
+
+    <textarea
+        id="comments"
+        name="comments"
+        rows="5"
+        cols="40"
+        placeholder="Type here..."></textarea>
+
+    <br><br>
+
+    <button
+    type="submit"
+    id="submitBtn"
+    style="
+    padding:10px 20px;
+    background:#3b82f6;
+    color:white;
+    border:none;
+    border-radius:8px;
+    ">
+    Submit Survey
+</button>
+
+<button
+    type="reset"
+    id="resetBtn"
+    style="
+    padding:10px 20px;
+    background:#ef4444;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-left:10px;
+    ">
+    Reset Form
+</button>
+
+</form>
